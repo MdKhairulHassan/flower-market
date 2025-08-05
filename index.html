@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tailwind CSS Link Start -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- Tailwind CSS Link End -->
+
+  <!-- Google Font Start -->
+  <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet"> -->
+  <!-- Google Font End -->
+
+  <!-- Font Awesome Icon Start -->
+  <link rel="stylesheet" href="style/all.min.css">
+  <!-- Font Awesome Icon End -->
+
+  <title>Flower-Market</title>
+
+  <link rel="stylesheet" href="style/tailwind.config.css">
+
+</head>
+
+<body class="bg-[#F5F8FF]">
+  <header class="pt-[1rem] pb-[8rem]">
+    <div class="max-w-(--container-width) max-md:max-w-(--container-smwidth) mx-auto">
+      <nav class="flex items-center max-md:justify-between">
+        <div class="w-1/5 max-md:w-2/5 max-md:justify-end max-md:flex">
+          <img src="assets/logo.png" alt="logo image">
+        </div>
+
+        <div class="w-3/5 max-md:hidden">
+          <ul class="flex justify-end text-(--color-paragraph) text-base gap-10">
+            <li><a href=""
+                class="font-[family-name:var(--font-Inter)] hover:text-(--color-primary) hover:font-bold">Home</a></li>
+            <li><a href="" class="font-[Inter] hover:text-(--color-primary) hover:font-bold">Shop</a></li>
+            <li><a href=""
+                class="font-[family-name:var(--font-Inter)] hover:text-(--color-primary) hover:font-bold">About
+                us</a></li>
+          </ul>
+        </div>
+
+        <div class="w-1/5 flex justify-center font-[Inter] max-md:w-2/5">
+          <button><a href=""> <i class="fa-solid fa-cart-shopping"></i> Cart ($56)</a></button>
+        </div>
+      </nav>
+    </div>
+
+
+    <div
+      class="w-1/2 max-md:w-full max-md:bg-[url('assets/hero-flower.png')] max-md:bg-cover max-md:bg-center max-md:bg-no-repeat max-md:py-[8rem] max-md:mt-[6rem]">
+    </div>
+
+    <div
+      class="flex justify-between items-end pt-[8rem] max-md:pt-0 max-md:flex-col-reverse max-w-(--container-width) max-md:max-w-(--container-smwidth) mx-auto">
+      <div class="w-1/2 max-md:w-full max-md:px-9">
+        <h1
+          class="text-black font-[family-name:var(--font-Noto-Serif)] font-bold text-7xl leading-24 max-md:text-2xl max-md:leading-normal max-md:pt-7">
+          ALWAYS<span class="text-(--color-secondary)"> FRESH
+            <br> FLOWERS</span>
+        </h1>
+        <p class="text-(--color-paragraph) text-2xl font-[Inter] font-normal pt-6 max-md:text-sm">Indulge your senses
+          with the
+          beauty and fragrance of our fresh flower shop.
+          From classic roses to exotic
+          blooms, we
+          offer a wide variety of fresh flowers that are perfect for any occasion.</p>
+      </div>
+      <div class="w-1/2 max-md:hidden">
+        <img src="assets/hero-flower.png" alt="">
+      </div>
+    </div>
+  </header>
+  <main>
+
+    <!-- Products Part Start -->
+    <section class="py-[5rem] max-md:py-[1rem] max-w-(--container-width) max-md:max-w-(--container-smwidth) mx-auto">
+      <div class="text-center px-[15rem] max-md:px-0">
+        <h1 class="text-(--color-secondary) font-[family-name:var(--font-Noto-Serif)] font-bold text-5xl">
+          Our<span class="text-black"> Plants</span>
+        </h1>
+        <p class="text-(--color-paragraph) font-[family-name:var(--font-Inter)] text-xl pt-7 max-md:px-7">Indulge your
+          senses with the beauty and fragrance of our fresh flower shop. From classic roses to exotic blooms, we offer a
+          wide variety of fresh.</p>
+      </div>
+
+      <div class="flex justify-center">
+        <div class="grid grid-cols-4 gap-y-20 gap-x-7 pt-10 max-md:grid-cols-2">
+          <div class="text-center w-[17rem] max-md:w-[10rem]">
+            <img src="assets/sample-flower-image.png" alt="">
+            <h6 class="font-[family-name:var(--font-Inter)] font-medium text-2xl text-[#111111] mt-3">Lily Blossom</h6>
+            <p class="font-[family-name:var(--font-Inter)] font-bold text-2xl text-[#111111] mb-7">20 USD</p>
+            <button><a href="#"
+                class="py-[.75rem] px-[5rem] bg-(--color-secondary) text-white hover:bg-(--color-paragraph) font-[family-name:var(--font-Inter)] font-semibold text-base max-md:px-[1.50rem]">ADD
+                TO CART</a></button>
+          </div>
+          <div class="text-center w-[17rem] max-md:w-[10rem]">
+            <img src="assets/sample-flower-image.png" alt="">
+            <h6 class="font-[family-name:var(--font-Inter)] font-medium text-2xl text-[#111111] mt-3">Lily Blossom</h6>
+            <p class="font-[family-name:var(--font-Inter)] font-bold text-2xl text-[#111111] mb-7">20 USD</p>
+            <button><a href="#"
+                class="py-[.75rem] px-[5rem] bg-(--color-secondary) text-white hover:bg-(--color-paragraph) font-[family-name:var(--font-Inter)] font-semibold text-base max-md:px-[1.50rem]">ADD
+                TO CART</a></button>
+          </div>
+          <div class="text-center w-[17rem] max-md:w-[10rem]">
+            <img src="assets/sample-flower-image.png" alt="">
+            <h6 class="font-[family-name:var(--font-Inter)] font-medium text-2xl text-[#111111] mt-3">Lily Blossom</h6>
+            <p class="font-[family-name:var(--font-Inter)] font-bold text-2xl text-[#111111] mb-7">20 USD</p>
+            <button><a href="#"
+                class="py-[.75rem] px-[5rem] bg-(--color-secondary) text-white hover:bg-(--color-paragraph) font-[family-name:var(--font-Inter)] font-semibold text-base max-md:px-[1.50rem]">ADD
+                TO CART</a></button>
+          </div>
+          <div class="text-center w-[17rem] max-md:w-[10rem]">
+            <img src="assets/sample-flower-image.png" alt="">
+            <h6 class="font-[family-name:var(--font-Inter)] font-medium text-2xl text-[#111111] mt-3">Lily Blossom</h6>
+            <p class="font-[family-name:var(--font-Inter)] font-bold text-2xl text-[#111111] mb-7">20 USD</p>
+            <button><a href="#"
+                class="py-[.75rem] px-[5rem] bg-(--color-secondary) text-white hover:bg-(--color-paragraph) font-[family-name:var(--font-Inter)] font-semibold text-base max-md:px-[1.50rem]">ADD
+                TO CART</a></button>
+          </div>
+          <div class="text-center w-[17rem] max-md:w-[10rem]">
+            <img src="assets/sample-flower-image.png" alt="">
+            <h6 class="font-[family-name:var(--font-Inter)] font-medium text-2xl text-[#111111] mt-3">Lily Blossom</h6>
+            <p class="font-[family-name:var(--font-Inter)] font-bold text-2xl text-[#111111] mb-7">20 USD</p>
+            <button><a href="#"
+                class="py-[.75rem] px-[5rem] bg-(--color-secondary) text-white hover:bg-(--color-paragraph) font-[family-name:var(--font-Inter)] font-semibold text-base max-md:px-[1.50rem]">ADD
+                TO CART</a></button>
+          </div>
+          <div class="text-center w-[17rem] max-md:w-[10rem]">
+            <img src="assets/sample-flower-image.png" alt="">
+            <h6 class="font-[family-name:var(--font-Inter)] font-medium text-2xl text-[#111111] mt-3">Lily Blossom</h6>
+            <p class="font-[family-name:var(--font-Inter)] font-bold text-2xl text-[#111111] mb-7">20 USD</p>
+            <button><a href="#"
+                class="py-[.75rem] px-[5rem] bg-(--color-secondary) text-white hover:bg-(--color-paragraph) font-[family-name:var(--font-Inter)] font-semibold text-base max-md:px-[1.50rem]">ADD
+                TO CART</a></button>
+          </div>
+          <div class="text-center w-[17rem] max-md:w-[10rem]">
+            <img src="assets/sample-flower-image.png" alt="">
+            <h6 class="font-[family-name:var(--font-Inter)] font-medium text-2xl text-[#111111] mt-3">Lily Blossom</h6>
+            <p class="font-[family-name:var(--font-Inter)] font-bold text-2xl text-[#111111] mb-7">20 USD</p>
+            <button><a href="#"
+                class="py-[.75rem] px-[5rem] bg-(--color-secondary) text-white hover:bg-(--color-paragraph) font-[family-name:var(--font-Inter)] font-semibold text-base max-md:px-[1.50rem]">ADD
+                TO CART</a></button>
+          </div>
+          <div class="text-center w-[17rem] max-md:w-[10rem]">
+            <img src="assets/sample-flower-image.png" alt="">
+            <h6 class="font-[family-name:var(--font-Inter)] font-medium text-2xl text-[#111111] mt-3">Lily Blossom</h6>
+            <p class="font-[family-name:var(--font-Inter)] font-bold text-2xl text-[#111111] mb-7">20 USD</p>
+            <button><a href="#"
+                class="py-[.75rem] px-[5rem] bg-(--color-secondary) text-white hover:bg-(--color-paragraph) font-[family-name:var(--font-Inter)] font-semibold text-base max-md:px-[1.50rem]">ADD
+                TO CART</a></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Products Part End -->
+
+    <!-- Customers Part Start -->
+    <section class="py-[5rem] max-md:py-[1rem] max-w-(--container-width) max-md:max-w-(--container-smwidth) mx-auto">
+      <div class="flex justify-center gap-x-12 max-md:flex-col">
+        <div class="w-[49%] relative max-md:w-full flex justify-center">
+          <img src="assets/flower-store.png" alt="" class="max-md:w-[22rem]">
+          <img src="assets/trusted-badge.png" alt="" class="w-[50%] absolute top-[-20%] right-[-13%] max-md:hidden">
+        </div>
+        <div class="w-[49%] max-md:w-full">
+          <h3
+            class="text-black text-5xl font-bold font-[family-name:var(--font-Noto-Serif)] pr-[2rem] mt-[2rem] leading-16 max-md:pr-0 mb-5 max-md:text-3xl max-md:mb-[.25rem] max-md:pl-3 max-md:leading-10">
+            Flower & Plants Lover</h3>
+          <ol class="list-disc text-(--color-paragraph) font-[family-name:var(--font-Inter)] max-md:pl-6">
+            <li>
+              <p class="font-normal text-2xl pt-3 pr-9 max-md:pr-2 max-md:text-base">Indulge your senses with the
+                beauty and fragrance of our fresh flower shop. From classic roses to
+                exotic
+                blooms, we
+                offer a wide variety of fresh.</p>
+            </li>
+            <li>
+              <p class="font-normal text-2xl pt-3 pr-9 max-md:pr-0 max-md:text-base max-md:px-1">Indulge your senses
+                with the
+                beauty and fragrance of our fresh flower shop. From classic roses to
+                exotic
+                blooms, we
+                offer a wide variety of fresh.</p>
+            </li>
+            <li>
+              <p class="font-normal text-2xl pt-3 pr-9 max-md:pr-0 max-md:text-base max-md:px-1">Indulge your senses
+                with the
+                beauty and fragrance of our fresh flower shop. From classic roses to
+                exotic
+                blooms, we
+                offer a wide variety of fresh.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+    <!-- Customers Part End -->
+
+    <!-- Deals Part Start -->
+    <section class="py-[5rem] max-md:py-[1rem] max-w-(--container-width) max-md:max-w-(--container-smwidth) mx-auto">
+      <div class="text-center px-[15rem] max-md:px-0">
+        <h1 class="text-(--color-secondary) font-[family-name:var(--font-Noto-Serif)] font-bold text-5xl">
+          Latest<span class="text-black"> Deals</span>
+        </h1>
+        <p class="text-(--color-paragraph) font-[family-name:var(--font-Inter)] text-xl pt-7 max-md:px-7">Indulge your
+          senses with the beauty and fragrance of our fresh flower shop. From classic roses to exotic blooms, we offer a
+          wide variety of fresh.</p>
+      </div>
+      <div class="flex mt-20 gap-x-7 max-md:flex-col max-md:ml-24">
+        <div class="w-1/3 max-md:w-full">
+          <div class="bg-[url('assets/deal-bloom.png')] bg-center bg-cover bg-no-repeat rounded-2xl max-md:w-[80%]">
+            <div
+              class="bg-(--color-bg) py-[6.38rem] rounded-2xl text-center hover:bg-transparent max-md:py-[4rem] max-md:mt-6">
+              <p class="text-white font-bold text-xl font-[family-name:var(--font-Noto-Serif)]">60% Off | Bloom Plant
+              </p>
+              <h6 class="font-semibold text-white text-base underline font-[family-name:var(--font-Inter)]">Shop Now
+              </h6>
+            </div>
+          </div>
+          <div class="bg-[url('assets/deal-ana.png')] bg-center bg-cover bg-no-repeat rounded-2xl mt-8 max-md:w-[80%]">
+            <div
+              class="bg-(--color-bg) py-[6.38rem] rounded-2xl text-center hover:bg-transparent max-md:py-[4rem] max-md:mt-6">
+              <p class="text-white font-bold text-xl font-[family-name:var(--font-Noto-Serif)]">60% Off | Bloom Plant
+              </p>
+              <h6 class="font-semibold text-white text-base underline font-[family-name:var(--font-Inter)]">Shop Now
+              </h6>
+            </div>
+          </div>
+        </div>
+        <div class="w-2/3 max-md:w-full">
+          <div class="bg-[url('assets/deal-zabo.png')] bg-center bg-cover bg-no-repeat rounded-2xl max-md:w-[80%]">
+            <div
+              class="bg-(--color-bg) py-[14rem] rounded-2xl text-center hover:bg-transparent max-md:py-[4rem] max-md:mt-6">
+              <p class="text-white font-bold text-[2.50rem] max-md:text-xl font-[family-name:var(--font-Noto-Serif)]">
+                60% Off | Bloom
+                Plant
+              </p>
+              <h6
+                class="font-semibold text-white text-3xl underline max-md:text-base font-[family-name:var(--font-Inter)]">
+                Shop Now</h6>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Deals Part End -->
+  </main>
+  <footer>
+
+  </footer>
+</body>
+
+</html>

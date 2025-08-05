@@ -1,0 +1,18 @@
+/* Google Font Start  */
+@import url('https://fonts.googleapis.com');
+@import url('https://fonts.gstatic.com');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap');
+/* Google Font End  */
+
+@import 'tailwindcss';
+
+:root {
+  --container-width: 1170px;
+  --container-smwidth: 560px;
+  --font-Inter: 'Inter', 'sans-serif';
+  --font-Noto-Serif: 'Noto Serif', 'serif';
+  --color-primary: #252432;
+  --color-secondary: #e95a08;
+  --color-paragraph: rgba(0, 0, 0, 0.5);
+  --color-bg: rgba(0, 0, 0, 0.4);
+}
